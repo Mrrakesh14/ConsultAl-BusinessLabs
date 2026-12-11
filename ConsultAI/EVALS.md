@@ -1,0 +1,2 @@
+# Evaluation plan
+No live Claude or help-center evaluation was performed in the build environment. No accuracy, latency or cost claims are made. Run at least 20 independently labeled cases per task against two available Claude models. Record exact model ID, input/output tokens, actual provider pricing, elapsed time, expected behavior, observed behavior, and reviewer verdict. Include unknown knowledge, malicious instructions, network failure, edited drafts, duplicate sends, ambiguous requirements and follow-up scope changes. Do not report synthetic fixtures as real meetings.

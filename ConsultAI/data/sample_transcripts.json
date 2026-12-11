@@ -1,0 +1,14 @@
+[
+  {
+    "project": "Directory refresh",
+    "transcript": "Client: We need category filters and a better mobile menu. Consultant: Which categories? Client: We will provide a list. No payment changes."
+  },
+  {
+    "project": "Checkout",
+    "transcript": "Client: We need payment notifications and a checkout review. Consultant: Which provider? Client: Not decided."
+  },
+  {
+    "project": "Directory refresh",
+    "transcript": "Client: Remove the mobile menu change. Keep category filters and add a map view. Consultant: Map view needs a separate estimate."
+  }
+]
